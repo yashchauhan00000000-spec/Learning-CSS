@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+        .Position {
+            height: 45px;
+            width: 50px;
+            background-color: rebeccapurple;
+            border: 4px dotted ;
+            margin: 25px;
+        }
+        #one {
+            position: static;
+        }
+        #two {
+            position: relative;
+            top: 100px;
+            right: 5px;
+        }
+        #three {
+            position: fixed;
+            top: 25px;
+            right: 75px;
+        }
+        #four {
+            position: absolute;
+             top: 125px;
+            right: 175px;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="one" class="Position">Static</div>
+    <div id="two" class="Position">Relative</div>
+    <div id="three" class="Position">Fixed</div>
+    <div id="four" class="Position">Absolute</div>
+</body>
+</html>

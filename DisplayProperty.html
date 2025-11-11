@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .box { 
+            height: 50px;
+            width: 50px;
+            background-color: blue;
+            text-align: center;
+            border: 3px solid;
+            border-radius: 30px;
+            /*Property 1*/
+            display: block;
+        }
+        .entity {
+             height: 50px;
+            width: 50px;
+            background-color: rgb(184, 146, 21);
+              text-align: center;
+            border: 1px dotted;
+            border-radius: 30px;
+            /*Property 2*/
+            display: inline;
+        }
+        .true {
+             height: 50px;
+            width: 50px;
+            background-color: rgb(167, 6, 20);
+              text-align: center;
+            border: 5px double;
+            border-radius: 30px;
+            /*Property 3*/
+            display: inline-block;
+        }
+        #true {
+            /*Property 4*/
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" class="box">Box1</div>
+    <div id="care" class="box">Box2</div>
+
+    <div id="Identity" class="entity">Real</div>
+    <div id="gif" class="entity">Image</div> 
+    <br>
+
+    <div id="true" class="true">Correct</div>
+    <div id="option" class="true">False</div>
+    
+</body>
+</html>

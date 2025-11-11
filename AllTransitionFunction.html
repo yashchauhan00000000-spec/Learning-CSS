@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+        .pseudo{
+            height: 70px;
+            width: 100px;
+            border-radius: 20px;
+            background-color: blueviolet;
+            transition-property: all;
+            transition-duration: 1s;
+            transition-timing-function:ease-in ;
+            transition-delay: 1s;
+            /* transition: all 1s ease-in 1s*/ /* Another way of implementing*/
+        }
+        .pseudo:hover {
+            height: 100px;
+            width: 120px;
+            background-color: red;
+        }
+        .pseudo:active {
+            height: 50px;
+            width: 110px;
+            background-color: darkblue;
+        }
+
+    </style>
+</head>
+<body>
+    <button class="pseudo">Click Me</button>
+</body>
+</html>

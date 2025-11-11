@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box {
+            height: 100px;
+            width: 125px;
+            background-color: blue;
+            border: 3px double black;
+            text-align: center;
+            position: relative;
+            top: 30px;
+            left: 20px;
+
+            animation-name: Display;
+            animation-duration: 4s;
+            animation-timing-function: ease-in;
+            animation-delay: 0ms;
+            /* For Continous Repeatition*/
+            animation-iteration-count:infinite;
+            animation-direction: normal;
+            
+           /** animation: Display 4s ease-in 0s 5 normal alternate;**/
+        }
+        @keyframes Display {
+          /**  from{left: 10px;}
+            to{left: 200px;}
+            --Another Way to do
+            0%{left: 10px;top: 10px;}
+            50%{left: 70px;top: 70px;}
+            100%{left: 200px;top:10px;}
+        } **/
+            0%{left: 10px;}
+            50%{left: 70px;}
+            100%{left: 200px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Animation</div>
+</body>
+</html>

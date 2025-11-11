@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#container{
+    height: 500px;
+    width: 500px;
+    margin: 20px;
+    padding: 15px;
+    border: 4px dotted blue;
+    background-color: brown;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    align-items: center;
+    align-content: center;
+}
+#headind{
+    text-align: left;
+}
+.box{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 2px;
+}
+#box1{background-color: aqua;}
+#box2{background-color: gold;}
+#box3{background-color: slateblue;}
+#box4{background-color: silver;}

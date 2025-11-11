@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Set</title>
+    <style>
+        .progress-container {
+            height: 25px;
+            width: 80%;
+            background-color: cornflowerblue;
+            border: 2px solid black;
+            border-radius: 20px;
+        }
+        .progress-bar {
+            background-color: blue;
+            height: 100%;
+            width: 50%;
+            border-radius: 20px;
+
+             animation: Loading 4s ease-in 0ms 10 ;
+        }
+        @keyframes Loading{
+            0%{width: 0%;}
+            90%{width: 90%;}
+            96%{width: 70%;}
+            100%{width: 100%;}
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-container">
+        <div class="progress-bar"></div>
+    </div>
+</body>
+</html>

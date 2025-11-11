@@ -1,0 +1,23 @@
+.container {
+    height: 110px;
+    width: 330px;
+    border: 2px dotted blueviolet;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    margin: 7px;
+}
+.Box1{
+background-color: red;
+height: 50px;
+width: 28px;
+float: right;
+}
+.Box2{
+background-color: deeppink;
+height: 50px;
+width: 39px;
+float: left;
+}
+ 
